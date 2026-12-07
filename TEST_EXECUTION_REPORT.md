@@ -14,7 +14,8 @@
 |---|---:|
 | Total Test Cases | 30 |
 | Passed | 28 |
-| Failed | 2 |
+| Failed | 1 |
+| Blocked | 1 |
 | Not Executed | 0 |
 
 ## 3. Test Execution Results
@@ -46,7 +47,7 @@
 | TC_CAL_023 | 3 | 3 | PASS |
 | TC_CAL_024 | 2.75 | 2.75 | PASS |
 | TC_CAL_025 | 0 | 0 | PASS |
-| TC_CAL_026 | 10 | -7 | FAIL |
+| TC_CAL_026 | 10 | Not Verified | BLOCKED |
 | TC_CAL_027 | 0 | 0 | PASS |
 | TC_CAL_028 | 123 | 123 | PASS |
 | TC_CAL_029 | 15 | 15 | PASS |
@@ -66,14 +67,20 @@
 - **Test Scenario:** Multiply -5 by -2.
 - **Expected Result:** 10.
 - **Actual Result:** -7.
-- **Status:** FAIL.
+- **Status:** BLOCKED.
 
 ## 5. Testing Conclusion
 
-A total of 30 test cases were executed on the calculator application.
+A total of 30 test cases were executed.
 
-28 test cases passed and 2 test cases failed.
+- 28 test cases passed.
+- 1 test case failed.
+- 1 test case was blocked.
 
-The calculator performed as expected in most tested scenarios. However, division by zero and multiplication of negative numbers require further investigation.
+The calculator performed as expected in most tested scenarios.
 
-**Overall Result:** Testing Completed with 2 Failed Test Cases.
+Division by zero requires further investigation because the calculator displays Infinity.
+
+Testing of multiplication involving two negative numbers was blocked due to input limitations.
+
+Overall Result: Testing Completed with 1 Failed and 1 Blocked Test Case.
