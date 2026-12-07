@@ -54,14 +54,14 @@
 
 ## 4. Failed Test Cases
 
-### TC_CALC_019 – Division by Zero
+### TC_CAL_019 – Division by Zero
 
 - **Test Scenario:** Divide 10 by 0.
 - **Expected Result:** Appropriate error message.
 - **Actual Result:** Infinity.
 - **Status:** FAIL.
 
-### TC_CALC_026 – Multiplication of Negative Numbers
+### TC_CAL_026 – Multiplication of Negative Numbers
 
 - **Test Scenario:** Multiply -5 by -2.
 - **Expected Result:** 10.
