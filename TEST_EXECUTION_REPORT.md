@@ -53,7 +53,7 @@
 | TC_CAL_029 | 15 | 15 | PASS |
 | TC_CAL_030 | 0 | 0 | PASS |
 
-## 4. Failed Test Cases
+## 4. Failed and Blocked Test Cases
 
 ### TC_CAL_019 – Division by Zero
 
@@ -62,12 +62,21 @@
 - **Actual Result:** Infinity.
 - **Status:** FAIL.
 
-### TC_CAL_026 – Multiplication of Negative Numbers
+### TC_CAL_026 – Negative Number Input (BLOCKED)
 
-- **Test Scenario:** Multiply -5 by -2.
-- **Expected Result:** 10.
-- **Actual Result:** -7.
-- **Status:** BLOCKED.
+- **Test Case ID:** TC_CAL_026
+
+- **Test Scenario:** Multiplication of two negative numbers
+
+- **Test Data:** -5 × -2
+
+- **Expected Result:** Calculator should display 10.
+
+- **Actual Result:** Not Verified – Unable to enter two negative operands independently using the available calculator controls.
+
+- **Status:** BLOCKED
+
+- **Reason:** The calculator interface does not provide a clearly identified sign-change or parentheses control to enter two negative operands independently.
 
 ## 5. Testing Conclusion
 
