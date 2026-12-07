@@ -78,7 +78,9 @@ The following functionalities are covered:
 - Passed: 28
 - Failed: 1
 - Blocked: 1
+- Not Executed: 0
 - Bug report: Completed
+- Testing notes: Completed
 
 ## 9. Author
 
