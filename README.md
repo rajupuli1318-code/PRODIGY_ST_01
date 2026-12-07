@@ -72,7 +72,13 @@ The following functionalities are covered:
 
 ## 8. Project Status
 
-Test case documentation is in progress. Test execution results will be updated after testing.
+- Test case documentation: Completed
+- Test execution: Completed
+- Total test cases: 30
+- Passed: 28
+- Failed: 1
+- Blocked: 1
+- Bug report: Completed
 
 ## 9. Author
 
