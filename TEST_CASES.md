@@ -8,7 +8,7 @@
 | Module | Basic Calculator |
 | Testing Type | Manual Testing |
 | Total Test Cases | 30 |
-| Test Case Status | Not Executed |
+| Test Case Status | Executed – 28 Passed, 1 Failed, 1 Blocked |
 
 ## 2. Test Design Techniques
 
@@ -28,9 +28,9 @@
 
 **Expected Result:** `5`
 
-**Actual Result:** Not Executed
+**Actual Result:** 5
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -42,9 +42,9 @@
 
 **Expected Result:** `30`
 
-**Actual Result:** Not Executed
+**Actual Result:** 30
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -56,9 +56,9 @@
 
 **Expected Result:** `15`
 
-**Actual Result:** Not Executed
+**Actual Result:** 15
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -70,9 +70,9 @@
 
 **Expected Result:** `6`
 
-**Actual Result:** Not Executed
+**Actual Result:** 6
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -84,9 +84,9 @@
 
 **Expected Result:** `3000`
 
-**Actual Result:** Not Executed
+**Actual Result:** 3000
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -98,9 +98,9 @@
 
 **Expected Result:** `5`
 
-**Actual Result:** Not Executed
+**Actual Result:** 5
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -112,9 +112,9 @@
 
 **Expected Result:** `0`
 
-**Actual Result:** Not Executed
+**Actual Result:** 0
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -126,9 +126,9 @@
 
 **Expected Result:** `-5`
 
-**Actual Result:** Not Executed
+**Actual Result:** -5
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -140,9 +140,9 @@
 
 **Expected Result:** `6`
 
-**Actual Result:** Not Executed
+**Actual Result:** 6
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -154,9 +154,9 @@
 
 **Expected Result:** `25`
 
-**Actual Result:** Not Executed
+**Actual Result:** 25
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -168,9 +168,9 @@
 
 **Expected Result:** `20`
 
-**Actual Result:** Not Executed
+**Actual Result:** 20
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -182,9 +182,9 @@
 
 **Expected Result:** `0`
 
-**Actual Result:** Not Executed
+**Actual Result:** 0
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -196,9 +196,9 @@
 
 **Expected Result:** `5`
 
-**Actual Result:** Not Executed
+**Actual Result:** 5
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -210,9 +210,9 @@
 
 **Expected Result:** `10000`
 
-**Actual Result:** Not Executed
+**Actual Result:** 10000
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -224,9 +224,9 @@
 
 **Expected Result:** `25`
 
-**Actual Result:** Not Executed
+**Actual Result:** 25
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -238,9 +238,9 @@
 
 **Expected Result:** `4`
 
-**Actual Result:** Not Executed
+**Actual Result:** 4
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -252,9 +252,9 @@
 
 **Expected Result:** `2.5`
 
-**Actual Result:** Not Executed
+**Actual Result:** 2.5
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -266,9 +266,9 @@
 
 **Expected Result:** `0`
 
-**Actual Result:** Not Executed
+**Actual Result:** 0
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -280,9 +280,9 @@
 
 **Expected Result:** Calculator should display an appropriate error message or handle division by zero safely.
 
-**Actual Result:** Not Executed
+**Actual Result:** Infinity
 
-**Status:** Not Executed
+**Status:** FAIL
 
 ---
 
@@ -294,9 +294,9 @@
 
 **Expected Result:** `100`
 
-**Actual Result:** Not Executed
+**Actual Result:** 100
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -308,9 +308,9 @@
 
 **Expected Result:** `2.5`
 
-**Actual Result:** Not Executed
+**Actual Result:** 2.5
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -322,9 +322,9 @@
 
 **Expected Result:** `3.3`
 
-**Actual Result:** Not Executed
+**Actual Result:** 3.3
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -336,9 +336,9 @@
 
 **Expected Result:** `3`
 
-**Actual Result:** Not Executed
+**Actual Result:** 3
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -350,9 +350,9 @@
 
 **Expected Result:** `2.75`
 
-**Actual Result:** Not Executed
+**Actual Result:** 2.75
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -364,9 +364,9 @@
 
 **Expected Result:** `0`
 
-**Actual Result:** Not Executed
+**Actual Result:** 0
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -378,9 +378,9 @@
 
 **Expected Result:** `10`
 
-**Actual Result:** Not Executed
+**Actual Result:** Not Verified – unable to enter two negative operands independently
 
-**Status:** Not Executed
+**Status:** BLOCKED
 
 ---
 
@@ -392,9 +392,9 @@
 
 **Expected Result:** Calculator display should be cleared.
 
-**Actual Result:** Not Executed
+**Actual Result:** Display reset to 0
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -406,9 +406,9 @@
 
 **Expected Result:** The display should show `123`.
 
-**Actual Result:** Not Executed
+**Actual Result:** Last digit removed; display showed 123
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -420,9 +420,9 @@
 
 **Expected Result:** `15`
 
-**Actual Result:** Not Executed
+**Actual Result:** 15
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -434,6 +434,6 @@
 
 **Expected Result:** Calculator should not crash or display an incorrect result.
 
-**Actual Result:** Not Executed
+**Actual Result:** 0
 
-**Status:** Not Executed
+**Status:** PASS
